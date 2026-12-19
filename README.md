@@ -1,21 +1,13 @@
-# HOLA MUNDO!! 
+# Hola, soy Diego 👋
 
+Estoy en segundo de **Desarrollo de Aplicaciones Web** en el IES José Planes, en Murcia. Me gusta hacer páginas claras, útiles y fáciles de usar.
 
-## APRENDIENDO TODOS LOS DÍAS!!!
+Ahora practico con **HTML, CSS, JavaScript, PHP y SQL**. También uso **Python** para pequeñas tareas de gestión y **Git** para organizar mi trabajo.
 
-**[Mi curriculum](https://zinckmurcia.github.io/CVDIEGOALFONSORODRIGUEZAGUILERA.pdf)**
+Antes de centrarme en el desarrollo web, trabajé coordinando equipos y atendiendo al público. Esa experiencia me enseñó a escuchar, organizar el trabajo y buscar soluciones con otras personas.
 
-<!--
-**zinckmurcia/zinckmurcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sigo aprendiendo y dando forma a mis proyectos. Puedes conocerme un poco mejor aquí:
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Mi web](https://zinckmurcia.github.io/)
+- [Mi currículo actualizado (PDF)](https://zinckmurcia.github.io/Diego_Rodriguez_CV.pdf)
+- [LinkedIn](https://www.linkedin.com/in/diegoarodriguezaguilera/)
